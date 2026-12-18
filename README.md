@@ -2,8 +2,8 @@
 
 <p align="center">
   <strong>Full-Stack Developer</strong><br>
-  Next.js · React · TypeScript · Supabase<br>
-  <sub>Mendoza, Argentina · Available for remote work</sub>
+  Next.js · React · TypeScript · Supabase (PostgreSQL)<br>
+  <sub>Mendoza, Argentina · Open to remote roles and freelance projects</sub>
 </p>
 
 <p align="center">
@@ -14,38 +14,47 @@
 
 ---
 
-I build production web applications for real clients — institutional sites, booking systems and custom admin panels. Most of my work ships end to end: I handle design, database, backend and deploy.
+I build web applications that are live and in daily use: institutional sites, booking systems and admin panels that non-technical people can run on their own. I take each project from end to end, from the data model and backend to the interface and the deploy.
 
-Currently working as a freelance developer and **open to full-time remote or hybrid roles**.
+**Open to junior full-time remote roles** and to freelance projects.
 
 ---
 
-## Featured work
+## My own products
+
+Two booking products I designed, built and run myself.
+
+| Product | What it does | Live |
+|---|---|---|
+| **Te Anoto** — Online appointments | Booking page for appointment-based businesses (barbershops, salons, clinics, studios). Customers pick a service, staff member, day and time from a link, with no app to install. The owner gets a mobile panel to manage the schedule, block days off and add phone bookings. The database prevents double bookings, team members get role-based access and data exports to a spreadsheet. | [teanoto.com.ar](https://teanoto.com.ar) |
+| **Al Toque** — Court bookings | Booking system for five-a-side football courts, in use at Al Toque Fútbol 5 (Malargüe). Players check live court availability and book online. | [canchitaaltoque.vercel.app](https://canchitaaltoque.vercel.app) |
+
+## Client work
 
 | Project | What it does | Stack | Live |
 |---|---|---|---|
 | **Jimena Cogo** — Provincial deputy's official site | Public institutional site, moderated citizen forum, and an admin panel that lets non-technical staff edit content and legislative projects without a redeploy | Next.js 16 · React 19 · TypeScript · Tailwind · Supabase · Vercel | [jimenacogo.com](https://www.jimenacogo.com/) |
-| **Departamento Navarro** — Booking platform | Tourist rental site with a full reservation system: two-way iCal calendar sync with Booking.com and Airbnb, live quoting by dates and guests, Google auth, loyalty program and admin dashboard | JavaScript · Serverless functions · Supabase · iCal sync · Vercel | [departamento-navarro.vercel.app](https://departamento-navarro.vercel.app) |
+| **Departamento Navarro** — Booking platform | Tourist rental site with a full reservation system: two-way iCal calendar sync with Booking.com and Airbnb, live quoting by dates and guests, Google sign-in, loyalty program and admin dashboard | JavaScript · Serverless functions · Supabase · iCal sync · Vercel | [departamento-navarro.vercel.app](https://departamento-navarro.vercel.app) |
 | **Club Tercer Tiempo** — Sports club site *(in progress)* | Multi-page site covering history, squads, honours, members and news, with an admin panel so the club updates everything without touching code | Next.js · TypeScript · Admin panel | [tercertiempoweb.netlify.app](https://tercertiempoweb.netlify.app) |
 
 ---
 
 ## Tech
 
-**Frontend** — React 19, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML/CSS
-**Backend & data** — Node.js, serverless functions, Supabase (PostgreSQL), REST APIs, authentication
-**Also** — Python, Java, Git, Vercel, Netlify, GSAP / Framer Motion
-**Learning** — testing (Vitest, Playwright), Docker
+- **Frontend:** React 19, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML/CSS
+- **Backend & data:** Node.js, serverless functions, Supabase (PostgreSQL), REST APIs, authentication and role-based access
+- **Also:** Python, AWS, Java, Git, Vercel, Netlify, GSAP / Framer Motion
+- **Learning:** testing (Vitest, Playwright), Docker
 
 ---
 
 ## About
 
-Técnico Universitario en Programación — Universidad Tecnológica Nacional, San Rafael, Mendoza.
+I like problems where the hard part is the data model, not the CSS: calendar sync across three external systems, double-booking prevention, permission-scoped admin panels, content that non-technical people maintain themselves.
 
-I like problems where the hard part is the data model, not the CSS: calendar sync across three external systems, permission-scoped admin panels, content that non-technical people have to maintain themselves.
-
-Comfortable working in English (reading, writing and technical discussion).
+- **Now:** Co-founder and CTO at **Stratum**, a startup I'm building with a partner. I lead architecture and technology decisions and build the MVP on AWS with Python.
+- **Education:** Programming Technician (Técnico Universitario en Programación), Universidad Tecnológica Nacional, San Rafael, Mendoza. Final course in progress.
+- **Languages:** Spanish (native), English (intermediate).
 
 ---
 
@@ -60,11 +69,20 @@ Comfortable working in English (reading, writing and technical discussion).
 
 <br>
 
-Construyo aplicaciones web en producción para clientes reales: sitios institucionales, sistemas de reservas y paneles de administración a medida. Trabajo el proyecto de punta a punta — diseño, base de datos, backend y deploy.
+Construyo aplicaciones web que están en producción y se usan todos los días: sitios institucionales, sistemas de reservas y paneles de administración que puede manejar alguien que no programa. Llevo cada proyecto de punta a punta, desde el modelo de datos y el backend hasta la interfaz y el deploy.
 
-Actualmente trabajo como desarrollador freelance y estoy **abierto a puestos full-time remotos o híbridos**.
+**Abierto a puestos junior full-time remotos** y a proyectos freelance.
 
-### Proyectos destacados
+### Productos propios
+
+Dos productos de reservas que diseñé, desarrollé y mantengo yo.
+
+| Producto | Qué hace | Ver |
+|---|---|---|
+| **Te Anoto** — Turnos online | Página de turnos para negocios que trabajan con cita (barberías, peluquerías, consultorios, estudios). El cliente elige servicio, profesional, día y horario desde un link, sin instalar nada. El dueño tiene un panel en el celular para manejar la agenda, bloquear días y cargar turnos tomados por teléfono. La base de datos evita turnos duplicados, el equipo tiene permisos por rol y los datos se exportan a una planilla. | [teanoto.com.ar](https://teanoto.com.ar) |
+| **Al Toque** — Reserva de canchas | Sistema de reservas para canchas de fútbol 5, en uso en Al Toque Fútbol 5 (Malargüe). Los jugadores ven la disponibilidad en vivo y reservan online. | [canchitaaltoque.vercel.app](https://canchitaaltoque.vercel.app) |
+
+### Trabajos para clientes
 
 | Proyecto | Qué hace | Stack | Ver |
 |---|---|---|---|
@@ -74,16 +92,18 @@ Actualmente trabajo como desarrollador freelance y estoy **abierto a puestos ful
 
 ### Stack
 
-**Frontend** — React 19, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML/CSS
-**Backend y datos** — Node.js, funciones serverless, Supabase (PostgreSQL), APIs REST, autenticación
-**También** — Python, Java, Git, Vercel, Netlify, GSAP / Framer Motion
-**Aprendiendo** — testing (Vitest, Playwright), Docker
+- **Frontend:** React 19, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML/CSS
+- **Backend y datos:** Node.js, funciones serverless, Supabase (PostgreSQL), APIs REST, autenticación y permisos por rol
+- **También:** Python, AWS, Java, Git, Vercel, Netlify, GSAP / Framer Motion
+- **Aprendiendo:** testing (Vitest, Playwright), Docker
 
 ### Sobre mí
 
-Técnico Universitario en Programación — Universidad Tecnológica Nacional, San Rafael, Mendoza.
+Me interesan los problemas donde lo difícil es el modelo de datos, no el CSS: sincronizar calendarios entre tres sistemas externos, evitar reservas duplicadas, paneles con permisos por rol, contenido que tiene que poder mantener alguien que no programa.
 
-Me interesan los problemas donde lo difícil es el modelo de datos, no el CSS: sincronizar calendarios entre tres sistemas externos, paneles con permisos por rol, contenido que tiene que poder mantener alguien que no programa.
+- **Actualmente:** cofundador y CTO de **Stratum**, una startup que estoy construyendo con un socio. Lidero las decisiones de arquitectura y tecnología y desarrollo el MVP en AWS con Python.
+- **Formación:** Técnico Universitario en Programación, Universidad Tecnológica Nacional, San Rafael, Mendoza. Cursando la última materia.
+- **Idiomas:** español (nativo), inglés (intermedio).
 
 📧 [navarrolucas071@gmail.com](mailto:navarrolucas071@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/lucas-navarro071/) · 🌐 [Portafolio](https://portafolio-lucas-navarro.vercel.app)
 
